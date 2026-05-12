@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - KIRA Clinic</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-blue: #1A73E8;
+            --dark-blue: #0d47a1;
+            --success-green: #34A853; 
+            --dark: #202124;
+            --light-gray: #f8f9fa;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--light-gray);
+            margin: 0;
+            padding: 0;
+            color: var(--dark);
+        }
+
+        /* --- Header & Navigation Updated --- */
+        header {
+            background-color: #ffffff;
+            padding: 10px 8%; /* Nagabanyije padding ngo header ibe ntoya */
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        /* Logo Container Styling */
+        .logo-container {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            gap: 12px; /* Isiganya ifoto n'izina */
+        }
+
+        .logo-img {
+            height: 50px; /* Ingano ntoya ya logo */
+            width: auto;
+        }
+
+        .logo-text {
+            font-size: 22px;
+            font-weight: 700;
+            color: var(--primary-blue);
+        }
+
+        nav {
+            display: flex;
+            gap: 12px;
+            align-items: center;
+        }
+
+        nav a {
+            text-decoration: none;
+            background-color: var(--success-green);
+            color: white !important;
+            font-weight: 600;
+            padding: 8px 20px;
+            border-radius: 30px;
+            transition: 0.3s ease-in-out;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            transform: translateY(-2px);
+            filter: brightness(90%);
+        }
+
+        nav a.active-page {
+            background-color: #2e9148;
+        }
+
+        /* --- Hero Section --- */
+        .hero {
+            background: linear-gradient(135deg, var(--primary-blue), var(--dark-blue));
+            color: white;
+            padding: 80px 8%;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 45px;
+            margin: 0;
+            text-transform: capitalize;
+        }
+
+        .hero h1 span {
+            color: #81c995;
+        }
+
+        /* --- Contact Form Container --- */
+        .contact-container {
+            max-width: 800px;
+            margin: -60px auto 60px auto;
+            padding: 0 20px;
+        }
+
+        .form-card {
+            background: white;
+            padding: 45px;
+            border-radius: 25px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 10px;
+            font-weight: 600;
+            color: var(--primary-blue);
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 15px;
+            border: 2px solid #eef0f2;
+            border-radius: 12px;
+            box-sizing: border-box;
+            font-family: inherit;
+            font-size: 15px;
+            transition: 0.3s;
+            background-color: #fcfcfc;
+        }
+
+        input:focus, textarea:focus {
+            outline: none;
+            border-color: var(--primary-blue);
+            background-color: white;
+        }
+
+        .btn-send {
+            width: 100%;
+            background-color: var(--success-green);
+            color: white;
+            padding: 18px;
+            border: none;
+            border-radius: 50px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+            box-shadow: 0 5px 15px rgba(52, 168, 83, 0.3);
+        }
+
+        .btn-send:hover {
+            background-color: #2e9148;
+            transform: translateY(-2px);
+        }
+
+        footer {
+            text-align: center;
+            padding: 50px 20px;
+            color: #777;
+            font-size: 14px;
+        }
+
+        @media (max-width: 768px) {
+            header { flex-direction: column; gap: 15px; padding: 20px; }
+            .hero h1 { font-size: 32px; }
+            .form-card { padding: 30px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo-container">
+            <img src="KIRALogo.png" alt="KIRA Clinic Logo" class="logo-img">
+            <span class="logo-text">KIRA Clinic</span>
+        </a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="service.html">Services</a>
+            <a href="book appointment.html">Book Appointment</a>
+            <a href="contact.html" class="active-page">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Contact <span>Us</span></h1>
+            <p style="font-size: 18px; margin-top: 15px; opacity: 0.9;">We are here to provide the best medical care for you and your family.</p>
+        </div>
+    </section>
+
+    <div class="contact-container">
+        <div class="form-card">
+            <h2 style="text-align: center; margin-bottom: 35px; color: var(--dark);">Send Us a Message</h2>
+            <form action="#">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" placeholder="Enter your full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="example@gmail.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" placeholder="add description" required style="height: 150px;"></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="date of birth">date of birth</label>
+                    <input type="date" id="date" placeholder="dd/mm/yyy" required>
+
+                </div>
+
+                <button type="submit" class="btn-send">Send Message</button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+         <p>"Providing Quality Healthcare in Nyagatare."</p>
+    </footer>
+
+</body>
+</html>
